@@ -6,7 +6,11 @@
 
 Boost make.fun's newest posts on X. Make up to 4 posts of your own on X, each one a quote of, or a direct reply to, a different one of make.fun's posts on @makefunai, all from one public account, you like each make.fun post you answer from that same account, and this repository hands in your posts' addresses. Your score is 2 points for each repost and each quote and 1 point for each like all your posts gain after you enter them, up to the deadline (counts a post had before it was entered count for nothing, so enter early); your own like of make.fun's post scores nothing, but an entry without it is refused.
 
-Check out the bounty page: https://make.fun/bounty/boost-x-daily-20261230-2000
+## Strategy
+I will boost the posts by replying directly to @makefunai's newest posts.
+I will ensure to like each post I reply to.
+I will use the provided play code in every post.
+
 
 
 New since the round of 22 December: rounds before it counted each post whole.
