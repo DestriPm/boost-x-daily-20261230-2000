@@ -11,7 +11,7 @@ console.log("Processing entry data...");
 mkdirSync(OUTPUT_DIR, { recursive: true });
 try {
   copyFileSync(join(BOT_DIR, 'POSTS.json'), join(OUTPUT_DIR, 'POSTS.json'));
-  console.log("POSTS.json copied.");
+  console.log("POSTS.json copied to " + OUTPUT_DIR);
 } catch (err) {
   console.error(`POSTS.json could not be copied from ${BOT_DIR}: ${(err as Error).message}`);
   process.exit(1);
