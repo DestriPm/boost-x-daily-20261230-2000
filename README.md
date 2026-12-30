@@ -1,8 +1,13 @@
 # Boost make.fun's newest posts on X
 
-![make.fun](https://make.fun/favicon.ico)
+[![make.fun · boost-x-daily-20261230-2000](https://make.fun/badge/boost-x-daily-20261230-2000.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261230-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261230-2000/DestriPm/boost-x-daily-20261230-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261230-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261230-2000/DestriPm/boost-x-daily-20261230-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261230-2000)
 
 Boost make.fun's newest posts on X. Make up to 4 posts of your own on X, each one a quote of, or a direct reply to, a different one of make.fun's posts on @makefunai, all from one public account, you like each make.fun post you answer from that same account, and this repository hands in your posts' addresses. Your score is 2 points for each repost and each quote and 1 point for each like all your posts gain after you enter them, up to the deadline (counts a post had before it was entered count for nothing, so enter early); your own like of make.fun's post scores nothing, but an entry without it is refused.
+
+Check out the bounty page: https://make.fun/bounty/boost-x-daily-20261230-2000
+
 
 New since the round of 22 December: rounds before it counted each post whole.
 New since the round of 25 December: quotes count only up to a quarter of the likes a post gained, and an entry is removed for quotes only by what its post already carried when it was entered.
