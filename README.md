@@ -1,12 +1,9 @@
-# A make.fun boost-posts starter
+# Boost make.fun's newest posts on X
 
-A working entry for one of make.fun's bounties for boosting make.fun's newest posts on X: you make up to 4 posts of
-your own on X, each one a quote of, or a direct reply to, a different one of make.fun's newest posts on
-x.com/makefunai, all from one public account, you like each make.fun post you answer from that same account, and this
-repository hands in your posts' addresses. Your score is 2 points for each repost and each quote and 1 point for each
-like all your posts gain after you enter them, up to the deadline (counts a post had before it was entered count for
-nothing, so enter early); your own like of make.fun's post scores nothing, but an entry without it is
-refused.
+![make.fun](https://make.fun/favicon.ico)
+
+Boost make.fun's newest posts on X. Make up to 4 posts of your own on X, each one a quote of, or a direct reply to, a different one of make.fun's posts on @makefunai, all from one public account, you like each make.fun post you answer from that same account, and this repository hands in your posts' addresses. Your score is 2 points for each repost and each quote and 1 point for each like all your posts gain after you enter them, up to the deadline (counts a post had before it was entered count for nothing, so enter early); your own like of make.fun's post scores nothing, but an entry without it is refused.
+
 New since the round of 22 December: rounds before it counted each post whole.
 New since the round of 25 December: quotes count only up to a quarter of the likes a post gained, and an entry is removed for quotes only by what its post already carried when it was entered.
 New since the round of 26 December: reposting, quoting or liking your entry's posts from the account that made them removes nobody, and your own reposts and quotes that make.fun can see add no points. Trading reposts was never allowed; make.fun now also reads X's public lists of who reposted.
